@@ -1,0 +1,17 @@
+D:\DoAnWin\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\QuanLyKhachSan.exe.config
+D:\DoAnWin\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\QuanLyKhachSan.exe
+D:\DoAnWin\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\QuanLyKhachSan.pdb
+D:\DoAnWin\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\BUS.dll
+D:\DoAnWin\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\BUS.pdb
+D:\DoAnWin\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\DoAnWin\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.Properties.Resources.resources
+D:\DoAnWin\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\DoAnWin\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\DoAnWin\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\GUI.csproj.Up2Date
+D:\DoAnWin\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.exe
+D:\DoAnWin\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.pdb
+D:\DoAnWin\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\DAO.dll
+D:\DoAnWin\QuanLyKhachSan\QuanLyKhachSan\bin\Debug\DAO.pdb
+D:\DoAnWin\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.frmLogin.resources
+D:\DoAnWin\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.exe.config
+D:\DoAnWin\QuanLyKhachSan\QuanLyKhachSan\obj\Debug\QuanLyKhachSan.frmTrangChu.resources

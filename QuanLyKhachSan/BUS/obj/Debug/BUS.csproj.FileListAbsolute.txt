@@ -1,0 +1,9 @@
+D:\DoAnWin\QuanLyKhachSan\BUS\bin\Debug\BUS.dll
+D:\DoAnWin\QuanLyKhachSan\BUS\bin\Debug\BUS.pdb
+D:\DoAnWin\QuanLyKhachSan\BUS\bin\Debug\DAO.dll
+D:\DoAnWin\QuanLyKhachSan\BUS\bin\Debug\DAO.pdb
+D:\DoAnWin\QuanLyKhachSan\BUS\obj\Debug\BUS.csproj.AssemblyReference.cache
+D:\DoAnWin\QuanLyKhachSan\BUS\obj\Debug\BUS.csproj.CoreCompileInputs.cache
+D:\DoAnWin\QuanLyKhachSan\BUS\obj\Debug\BUS.csproj.Up2Date
+D:\DoAnWin\QuanLyKhachSan\BUS\obj\Debug\BUS.dll
+D:\DoAnWin\QuanLyKhachSan\BUS\obj\Debug\BUS.pdb
